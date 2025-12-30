@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Apex Internship Task 4</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <button class="tab active" data-tab="portfolio">Portfolio</button>
+            <button class="tab" data-tab="todo">To-Do List</button>
+            <button class="tab" data-tab="products">Products List</button>
+        </nav>
+    </header>
+
+    <div id="portfolio" class="section">
+        <iframe src="./portfolio/portfolio.html" frameborder="0" class="todo-frame"></iframe>
+    </div>
+    <div id="todo" class="section hide">
+        <iframe src="../Task2/todo.html" frameborder="0" class="todo-frame"></iframe>
+    </div>
+    <div id="products" class="section hide">
+        <iframe src="./ProductFilter/productFilter.html" frameborder="0" class="todo-frame"></iframe>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

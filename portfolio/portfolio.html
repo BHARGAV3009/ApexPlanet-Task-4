@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+    <title>Document</title>
+</head>
+<body>
+        <header>
+            <span>Developer</span>
+
+            <nav>
+                <a href="#intro">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </header>
+
+        <section>
+            <p id="intro">
+                <span id="name">Bhargav Reddy</span>
+                <span class="about">Personal Portfolio</span>
+                <span class="about">Web Developer</span>
+            </p>
+        </section>
+
+        <section id="about">
+            <div class="intro">
+                <h3>About Me</h3>
+                <p>I enjoy building clean, intuitive digital experiences that focus on usability and clarity. Through hands-on projects,
+                    I continuously explore how thoughtful design and structured logic come together to create meaningful products. I am
+                    always eager to learn, improve, and contribute to real-world applications.
+                </p>
+            </div>
+            <div class="skills">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS</li>
+                    <li>Javascript</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>React</li>
+                </ul>
+            </div>
+            
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h3>My Projects</h3>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div class="card-image">
+                            <img src="../assets/task.png" alt="To-Do List" width="380px" height="200px" style="object-fit: cover; object-position: center;">
+                        </div>
+                        <div class="card-content">
+                            <h4>To-Do List App</h4>
+                            <p>A task management tool using Local Storage to persist data, featuring add, delete, and completion
+                                status.</p>
+                            <div class="card-links">
+                                <span id="to-do">Live Demo</span>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="project-card">
+                        <div class="card-image">
+                            <img src="../assets/product.png" alt="Product Listing Page" width="auto" height="200px" style="object-fit: cover; object-position: center;">
+                        </div>
+                        <div class="card-content">
+                            <h4>Product Listing Page</h4>
+                            <p>An e-commerce style listing page with dynamic filtering by category and sorting by price.</p>
+                            <div class="card-links">
+                                <span id="product-list">Live Demo</span>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="project-card">
+                        <div class="card-image">
+                            <img src="../assets/task3.png" alt="Quiz, Image carousel and Weather" width="400px" height="200px" style="object-fit: cover; object-position: center;">
+                        </div>
+                        <div class="card-content">
+                            <h4>Quiz, Image carousel and Weather</h4>
+                            <p>A web application for three different use cases.</p>
+                            <div class="card-links">
+                                <span id="three-applications">Live Demo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <div class="container">
+                <h3>Get In Touch</h3>
+                <p class="contact-sub">Have a project in mind or just want to say hi? Feel free to send me a message.</p>
+        
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button id="submit" type="submit">Send Message</button>
+                </form>
+        
+                <!-- <div class="socials">
+                    <span>Email: bhargavchinnu25@gmail.com</span>
+                </div> -->
+            </div>
+        </section>
+        
+        <footer>
+            <p>&copy; 2025 Bhargav Reddy. All rights reserved.</p>
+        </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>

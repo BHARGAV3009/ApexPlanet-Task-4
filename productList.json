@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Apple MacBook Air M2",
+    "category": "Laptop",
+    "price": 99999,
+    "rating": 4.8,
+    "brand": "Apple",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+  },
+  {
+    "id": 2,
+    "name": "Dell G15 Gaming Laptop",
+    "category": "Laptop",
+    "price": 74999,
+    "rating": 4.5,
+    "brand": "Dell",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1602080858428-57174f9431cf"
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S23",
+    "category": "Mobile",
+    "price": 69999,
+    "rating": 4.6,
+    "brand": "Samsung",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf"
+  },
+  {
+    "id": 4,
+    "name": "iPhone 14",
+    "category": "Mobile",
+    "price": 79999,
+    "rating": 4.7,
+    "brand": "Apple",
+    "stock": false,
+    "image": "https://images.unsplash.com/photo-1661961112951-fb8b7a5e4b62"
+  },
+  {
+    "id": 5,
+    "name": "Sony WH-1000XM5 Headphones",
+    "category": "Accessories",
+    "price": 29999,
+    "rating": 4.9,
+    "brand": "Sony",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90"
+  },
+  {
+    "id": 6,
+    "name": "Logitech MX Master 3 Mouse",
+    "category": "Accessories",
+    "price": 9999,
+    "rating": 4.7,
+    "brand": "Logitech",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7"
+  },
+  {
+    "id": 7,
+    "name": "HP Pavilion 15",
+    "category": "Laptop",
+    "price": 58999,
+    "rating": 4.3,
+    "brand": "HP",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1593642634367-d91a135587b5"
+  },
+  {
+    "id": 8,
+    "name": "OnePlus Nord CE 3",
+    "category": "Mobile",
+    "price": 24999,
+    "rating": 4.4,
+    "brand": "OnePlus",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97"
+  },
+  {
+    "id": 9,
+    "name": "Boat Rockerz 450",
+    "category": "Accessories",
+    "price": 1499,
+    "rating": 4.1,
+    "brand": "Boat",
+    "stock": false,
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46"
+  },
+  {
+    "id": 10,
+    "name": "Asus VivoBook 14",
+    "category": "Laptop",
+    "price": 52999,
+    "rating": 4.2,
+    "brand": "Asus",
+    "stock": true,
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04"
+  }
+]

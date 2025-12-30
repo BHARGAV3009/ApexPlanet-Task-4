@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Store - Product Listing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="productFilter.css">
+</head>
+
+<body>
+
+    <header>
+        <span>Apex Store.</span>
+        <nav>
+            <button class="active">Shop</button>
+            <button>Cart(<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <div class="main-container" id="main-container">
+        <aside class="sidebar">
+            <div class="filter-group">
+                <h3>Search</h3>
+                <input type="text" id="search-input" placeholder="Search brand or product...">
+            </div>
+
+            <div class="filter-group">
+                <h3>Categories</h3>
+                <label><input type="checkbox" value="Laptop" class="category-filter">Laptops</label>
+                <label><input type="checkbox" value="Mobile" class="category-filter">Mobiles</label>
+                <label><input type="checkbox" value="Accessories" class="category-filter">Accessories</label>
+            </div>
+
+            <div class="filter-group">
+                <h3>Max Price (&#8377;)</h3>
+                <div class="price-slider">
+                    <input type="range" id="price-range"  min="0" max="100000" step="1000" value="100000">
+                    <p>Upto: &#8377;<span id="price-value">1,00,000</span></p>
+                </div>
+            </div>
+        </aside>
+
+        <section class="product-section">
+            <div class="sort-bar">
+                <span id="product-count">Showing all products</span>
+                <select id="sort-select">
+                    <option value="default">Sort by: Default</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                    <option value="rating">Rating: High to Low</option>
+                </select>
+            </div>
+
+            <div id="product-grid" class="product-grid"></div>
+
+        </section>
+    </div>
+
+    <script src="productFilter.js"></script>
+    
+</body>
+
+</html>
